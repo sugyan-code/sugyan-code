@@ -1,0 +1,20 @@
+{
+  "github": "",
+  "name": "Kada",
+  "paper_name": "The Kada Times",
+  "location": "Kathmandu",
+  "headline": "Lvl.1 DevOps guy, learns only when a server rack falls on him",
+  "accent": "#c8372d",
+  "ticker": ["Now playing: Armonia", "Lvl.1 DevOps", "Reporting from Kathmandu"],
+  "links": [
+    {"label": "Instagram", "url": "https://instagram.com/YOUR_HANDLE"},
+    {"label": "Spotify", "url": "https://open.spotify.com/user/YOUR_ID"},
+    {"label": "Email", "url": "mailto:you@example.com"}
+  ],
+  "stack": ["JS", "CSS", "HTML", "Kotlin", "C", "Lua", "Python", "QBasic", "Visual Basic"],
+  "gif": "rack.gif",
+  "projects": [
+    {"name": "Armonia", "tag": "Kotlin", "summary": "Music player built in Kotlin featuring canvases, lyrics, and high-quality sound.", "url": "https://github.com/YOUR_USERNAME/Armonia"}
+  ],
+  "stats": true
+}
